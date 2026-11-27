@@ -2,7 +2,7 @@
   STILL A WIP!! im too lazy to do the rest and i cant find a way to update my readme without it showing on public display :P
 
 <div align="top">
-  <img src=https://i.postimg.cc/4dXZBLqG/hedr.png width="100%" alt="header banner">
+  <img src=https://i.postimg.cc/057PKH2q/up-D-HRD.png width="100%" alt="header banner">
 
    <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=capsule-render&size=19&letterSpacing=3.5px&duration=4500&pause=900&color=44439D&center=true&width=435&lines=I'll+break+your+bones..;..with+all+the+love+I+carry." alt="Typing SVG" /></a>
@@ -38,4 +38,4 @@
   </a>
 </p>
 
-<img src=https://i.postimg.cc/RC66fq7Y/unD.HRD.png width="100%" alt="UNDER banner">
+<img src=https://i.postimg.cc/sXNyPtQc/un-D-HRD.png width="100%" alt="UNDER banner">
