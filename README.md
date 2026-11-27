@@ -1,4 +1,5 @@
-##STILL A WIP! pls dnc im too lazy to do the rest
+<div align="center">
+  STILL A WIP!! im too lazy to do the rest and i cant find a way to update my readme without it showing on public display :P
 <div align="top">
   <img src=https://i.postimg.cc/4dXZBLqG/hedr.png width="100%" alt="header banner">
 <div align="center">
