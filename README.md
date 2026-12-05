@@ -1,3 +1,4 @@
+# movies, series & games I like :
 ![Sliding Banner](./assets/marquee.svg)
 
 <p align="center">
