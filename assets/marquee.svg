@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="Sliding Banner">
+  <defs>
+    <clipPath id="banner-clip">
+      <rect x="0" y="0" width="900" height="72" />
+    </clipPath>
+  </defs>
+
+  
+  <rect x="0" y="0" width="900" height="72" fill="#111827" />
+
+  
+  <g clip-path="url(#banner-clip)">
+    <g>
+      <text x="900" y="46" fill="#FFFFFF" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="28" font-weight="700">
+        Sonic the hedgehog , HTTYD , TADC , MLP , Teen Titans Go! , Dr. House , SpongeBob , Fool Nights , Undertale , Diary of a Whimpy Kid , South Park , Roblox FTF !! , Jurassic Park , Animal Hospital , The last of us , Horizon , Trollhunters , Monster in Paris , Rise of Guardians , almost every disney pricess' movies , Arcane , Underworld , World War Z , Kung Fu Panda , Dreamworks movies
+      </text>
+
+      
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-6500 0" dur="45s" repeatCount="indefinite" />
+    </g>
+  </g>
+</svg>
