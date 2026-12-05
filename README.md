@@ -1,4 +1,4 @@
-
+![Sliding Banner](./assets/marquee.svg)
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
