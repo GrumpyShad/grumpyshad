@@ -1,6 +1,6 @@
 # movies, series & games I like :
 ![Sliding Banner](./assets/firsthalf.svg)
-![Sliding Banner](./assets/sndhalf.svg)
+![Sliding Banner](assets/sndhalf.svg)
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
