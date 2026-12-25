@@ -1,3 +1,5 @@
+<img src=https://i.postimg.cc/sxVY0SzW/Screenshot-20261225-014122-Pony-Town.jpg>
+
 # movies, series & games I like :
 ![Sliding Banner](./assets/firsthalf.svg)
 ![Sliding Banner](assets/sndhalf.svg)
